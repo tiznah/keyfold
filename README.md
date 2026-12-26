@@ -1,25 +1,26 @@
-[![Keyfold — a sample OpenPGP conversation on macOS](docs/preview.png)](https://tiznah.gwei.limo/keyfold/index.html)
+[![Keyfold · A sample OpenPGP conversation on macOS](docs/preview.png)](https://github.com/tiznah/keyfold/releases/tag/mac-v4.1)
 
-**[Get Keyfold for Mac ↗](https://tiznah.gwei.limo/keyfold/index.html)** · [User guide](docs/guide.md) · [Security notes](SECURITY.md) · [Runtime](runtime/README.md)
+**[Download Keyfold for Mac ↓](https://github.com/tiznah/keyfold/releases/download/mac-v4.1/Keyfold-4.1-macOS.zip)** · [User guide](docs/guide.md) · [Security](SECURITY.md) · [Runtime](runtime/README.md)
 
-**Keyfold 4.1** uses your Mac’s GnuPG keyring. The personal build is locally signed and has no Apple notarization.
+Apple silicon · macOS 26+ · [Preview 4.1 and checksum](https://github.com/tiznah/keyfold/releases/tag/mac-v4.1)
 
-## Send an encrypted message
+Unzip and drag **Keyfold** into Applications. This build is signed locally and has no Apple notarization. macOS may block it.
 
-1. Choose **Use without saving**, then **New conversation**. Paste the recipient’s public key.
-2. Compare the full fingerprint with them over a separate trusted channel.
-3. Type `See you at the studio at ten.` and press **Return**. Keyfold copies the encrypted text.
-4. Paste it into your usual chat app to send it. Paste an encrypted reply into Keyfold to read it.
+Encrypt, sign and verify messages with your Mac’s GnuPG keyring.
 
-Temporary chats disappear when Keyfold locks. Your GnuPG keys stay on your Mac.
+## Send a private message
+
+1. Open **Keyfold** and unlock it. Choose **Use without saving** and start a **New conversation**.
+2. Paste the recipient’s public key. Compare the full fingerprint with them over a separate trusted channel.
+3. Type `See you at the studio at ten.` and press **Return**. Paste the encrypted text into your usual chat app to send it.
+
+Temporary chats disappear when Keyfold locks. Your GnuPG keys stay on this Mac.
 
 ## Rebuild locally
 
-Use an Apple silicon Mac running macOS 26, Xcode Command Line Tools, and Python 3.10+.
+Use a local checkout, Xcode Command Line Tools and Python 3.10+. See the [pinned engine instructions](docs/guide.md#rebuild-locally).
 
 ```sh
 python3 runtime/assemble.py
 bash build.sh
 ```
-
-The app builds into `build/Keyfold.app`. If the pinned runtime check fails, [review the build notes](docs/guide.md#rebuild-locally) before proceeding.
